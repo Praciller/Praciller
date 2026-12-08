@@ -55,9 +55,7 @@ Selected for **AI Engineer / Applied AI Engineer** roles in Thailand. Each proje
 ## Latest notes
 
 <!-- BLOG-POST-LIST:START -->
-- [Demo ผ่านแล้ว ทำไม AI ยังไม่พร้อมใช้จริง?](https://dreamlogsdata.com/writing/prototype-to-production-ai/)
-- [AI ตอบผิด แล้วเราจะรู้ได้อย่างไร?](https://dreamlogsdata.com/writing/ai-observability/)
-- [งานไหนให้ AI ทำเอง งานไหนต้องให้คนตรวจ?](https://dreamlogsdata.com/writing/human-in-the-loop-ai/)
+- [AI เก่งขึ้นทุกวัน แล้วเราล่ะเก่งขึ้นด้วยไหม?](https://dreamlogsdata.com/writing/ai-next-bizcore-context-workflow-thinking/)
 <!-- BLOG-POST-LIST:END -->
 
 <details>
