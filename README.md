@@ -55,6 +55,7 @@ Selected for **AI Engineer / Applied AI Engineer** roles in Thailand. Each proje
 ## Latest notes
 
 <!-- BLOG-POST-LIST:START -->
+- [จะไปสหรัฐฯ ทำไมได้คู่มือไปบราซิล?](https://dreamlogsdata.com/writing/search-relevance-before-rag/)
 - [AI เก่งขึ้นทุกวัน แล้วเราล่ะเก่งขึ้นด้วยไหม?](https://dreamlogsdata.com/writing/ai-next-bizcore-context-workflow-thinking/)
 <!-- BLOG-POST-LIST:END -->
 
