@@ -18,7 +18,7 @@
 Selected for **AI Engineer / Applied AI Engineer** roles in Thailand. Each project notes its demo mode: live inference, synthetic evidence, or fixtures.
 
 - **[Receipt AI Expense Tracker](https://github.com/Praciller/receipt-ai-expense-tracker)** · [Demo](https://receipt-ai-expense-tracker-eta.vercel.app/) — Guest-accessible Thai/English workflow: a fixed synthetic review without an AI call, plus optional live image extraction with human review and browser-local saving. Production reports provider routes configured; successful live parsing has not been verified.
-- **[Customer Support RAG Triage Agent](https://github.com/Praciller/customer-support-rag-triage-agent)** · [Demo](https://customer-support-rag-triage-agent.onrender.com/) — Synthetic support triage with bounded case retrieval, an inspectable workflow trace, and human-action routing. Policy-authority API v2 was merged in [PR #121](https://github.com/Praciller/customer-support-rag-triage-agent/pull/121) on 2026-12-27 and is served by the hosted demo (checked 2026-12-31).
+- **[Customer Support RAG Triage Agent](https://github.com/Praciller/customer-support-rag-triage-agent)** · [Demo](https://customer-support-rag-triage-agent.onrender.com/) · [Project log (TH)](https://dreamlogsdata.com/projects/customer-support-rag-triage-agent/) — Synthetic support triage with bounded case retrieval, an inspectable workflow trace, and human-action routing. Policy-authority API v2 was merged in [PR #121](https://github.com/Praciller/customer-support-rag-triage-agent/pull/121) on 2026-12-27 and is served by the hosted demo (checked 2026-12-31).
 - **[EvalOps Lab](https://github.com/Praciller/evalops-lab)** · [Evidence](https://praciller.github.io/evalops-lab/) — Versioned retrieval evidence, regression policies, CI gates, and failure analysis. Public console uses sanitized synthetic evidence, not live model runs.
 - **[VeriClaim AI](https://github.com/Praciller/vericlaim-ai)** · [Demo](https://vericlaim-web.vercel.app/) — Evidence-driven claim verification, provenance, and reproducible evaluation. Hosted demo is fixture-only.
 - **[OpenDQ Observatory](https://github.com/Praciller/opendq-observatory)** · [Live](https://opendq-observatory.vercel.app/) — Operational data quality, drift and incident monitoring, lineage, deterministic RCA, and bounded AI explanations.
@@ -58,6 +58,8 @@ Selected for **AI Engineer / Applied AI Engineer** roles in Thailand. Each proje
 - [จะไปสหรัฐฯ ทำไมได้คู่มือไปบราซิล?](https://dreamlogsdata.com/writing/search-relevance-before-rag/)
 - [AI เก่งขึ้นทุกวัน แล้วเราล่ะเก่งขึ้นด้วยไหม?](https://dreamlogsdata.com/writing/ai-next-bizcore-context-workflow-thinking/)
 <!-- BLOG-POST-LIST:END -->
+
+Project logs: [AI รู้ว่าลูกค้าถามเรื่องอะไร แล้วทำไมยังค้นผิดเรื่อง?](https://dreamlogsdata.com/projects/customer-support-rag-triage-agent/) · [All project logs](https://dreamlogsdata.com/projects/)
 
 <details>
   <summary><strong>GitHub stats</strong></summary>
